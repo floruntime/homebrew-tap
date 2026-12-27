@@ -1,30 +1,30 @@
 class Flo < Formula
   desc "Streams, queues, KV, workflows and processing in one runtime"
   homepage "https://github.com/floruntime/flo"
-  version "0.1.0-dev.24"
+  version "0.1.0-dev.25"
   license "Apache-2.0"
 
   depends_on macos: :sequoia
 
   on_macos do
     on_arm do
-      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.24/flo-aarch64-macos.tar.gz"
-      sha256 "cb52d8ecc3172bcb01e5c11954614024b28c82bf32ec65db2a699b0cee6a7bc7"
+      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.25/flo-aarch64-macos.tar.gz"
+      sha256 "04c9d36edbbf3a9cb28a9486f6752c35ea7db4b7d804142cd7d1caca16a8031a"
     end
     on_intel do
-      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.24/flo-x86_64-macos.tar.gz"
-      sha256 "92c820aa6baaf49bcf10f9e1f97dee33e42e449437495da2114cb339c58b21d9"
+      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.25/flo-x86_64-macos.tar.gz"
+      sha256 "16a36ece2397091d0d6c378436f918e721152d97a2a83fb222508d64980fe915"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.24/flo-aarch64-linux.tar.gz"
-      sha256 "8fc696f5fd02abfaf42615986f705f8424f72b57963f5ba2351ecbc24766f5cd"
+      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.25/flo-aarch64-linux.tar.gz"
+      sha256 "31287eec6fbdfc910a91b1275e121c468854419be01eadf66a0639c44045c497"
     end
     on_intel do
-      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.24/flo-x86_64-linux.tar.gz"
-      sha256 "09719190150bb843c63c6e98485bb0daa50230bc8a6cfff5c24e0e12a3053783"
+      url "https://github.com/floruntime/flo/releases/download/v0.1.0-dev.25/flo-x86_64-linux.tar.gz"
+      sha256 "2e2f35bd768bf0bb2c2075cf2b68ad8f8d469e574535a717375633310b89963f"
     end
   end
 
