@@ -56,10 +56,11 @@ class Flo < Formula
 
   def caveats
     <<~EOS
-      Start a server:
-        flo server start
-      Clients connect on port 9000 (set FLO_ENDPOINT to point the CLI elsewhere);
-      the dashboard listens on http://127.0.0.1:9002.
+      Start a server for this machine, with no key and the dashboard on
+      http://127.0.0.1:9002:
+        flo server start --dev
+      Without --dev, clients need a key and there is no dashboard. Clients
+      connect on port 9000 (set FLO_ENDPOINT to point the CLI elsewhere).
     EOS
   end
 
